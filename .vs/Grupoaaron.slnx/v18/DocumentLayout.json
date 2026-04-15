@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Merary\\Desktop\\Grupoaaron\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9061EC5D-5DF3-4D6B-9B71-B4534D90A1ED}|Grupoaaron\\Grupoaaron.csproj|c:\\users\\merary\\desktop\\grupoaaron\\grupoaaron\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9061EC5D-5DF3-4D6B-9B71-B4534D90A1ED}|Grupoaaron\\Grupoaaron.csproj|solutionrelative:grupoaaron\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Merary\\Desktop\\Grupoaaron\\Grupoaaron\\Program.cs",
+              "RelativeDocumentMoniker": "Grupoaaron\\Program.cs",
+              "ToolTip": "C:\\Users\\Merary\\Desktop\\Grupoaaron\\Grupoaaron\\Program.cs",
+              "RelativeToolTip": "Grupoaaron\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T15:45:24.016Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
